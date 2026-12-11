@@ -1,24 +1,23 @@
 # Nguyễn Đức Lương
 
-**Software Engineering Student | Unity Developer**
+**Unity Developer | Software Engineering Student**
 
-![Portrait of Nguyễn Đức Lương](profile-img.jpg)
-
-Location: Ho Chi Minh City, Vietnam  
-Email: [nguyenducluongwe@gmail.com](mailto:nguyenducluongwe@gmail.com)  
-Phone: [0946186245](tel:+84946186245)  
+Ho Chi Minh City, Vietnam  
+Email: nguyenducluongwe@gmail.com  
+Phone: 0946186245  
 GitHub: [github.com/NguyenDucLuongWork](https://github.com/NguyenDucLuongWork)
 
 ---
 
-## Profile
+## About Me
 
-Software Engineering student who enjoys exploring new technologies and building software projects. Eager to strengthen technical skills, gain practical experience, and keep learning through challenging projects.
+I am an aspiring Unity Developer with a strong interest in game development, software architecture, and emerging technologies. I enjoy building game systems, exploring technical solutions, and using AI-assisted workflows to improve development efficiency. I am eager to gain practical experience and continuously develop my engineering skills.
 
 ## Education
 
 **Industrial University of Ho Chi Minh City**  
-Software Engineering | 2021–2026
+Software Engineering  
+2021 – Expected 2026/2027
 
 ## Technical Skills
 
@@ -27,23 +26,69 @@ Software Engineering | 2021–2026
 | Unity & C# | Git & GitHub |
 | Object-Oriented Programming (OOP) | Java |
 | Design Patterns | Basic Microservice Architecture |
-| Game Optimization | |
+| Game Optimization | Spring |
 | HLSL, ShaderLab & Shader Graph | |
 | Unity UI: uGUI & UI Toolkit (UXML) | |
-| Agentic AI Development Workflow | |
+| AI-Assisted Development Workflow | |
 
-## Project Experience
+## Projects
 
-### HarvestGrid
+### 1. HarvestGrid – Mobile Casual Farming Game
 
-**Role:** Team Leader, Developer, and Artist  
+**Role:** Technical Lead, Gameplay Developer, Tester, and Artist  
+**Team Size:** 2 members
+
 **Repository:** [github.com/NguyenDucLuongWork/HarvestGrid](https://github.com/NguyenDucLuongWork/HarvestGrid)
 
-Unity and C# project involving uGUI, UI Toolkit (UXML), in-game MCP and CLI tools, built-in LLM integration, and an agentic AI development workflow.
+**Project Overview:**
 
-### Bach Hoa Nhanh — Grocery E-commerce Website
+A mobile casual game combining inventory management and automated farming mechanics, where players manage their inventory and develop their farms.
 
-**Role:** Team Leader and Backend Developer  
+**Responsibilities:**
+- Led the technical development and implementation of the game.
+- Independently handled most gameplay development, including game systems, mechanics, UI, and gameplay integration.
+- Worked on testing, debugging, and improving the overall gameplay experience.
+- Collaborated on development while handling most technical and visual implementation tasks.
+
+**Technologies & Tools:**
+- Unity & C#
+- uGUI and UI Toolkit (UXML)
+- In-game MCP and CLI tools
+- Built-in LLM integration
+- AI-Assisted Development Workflow
+
+### 2. Bach Hoa Nhanh – Grocery E-commerce Website
+
+**Role:** Technical Lead and Backend Developer  
+**Team Size:** 4 members
+
 **Repository:** [github.com/NguyenDucLuongWork/bachhoanhanh](https://github.com/NguyenDucLuongWork/bachhoanhanh)
 
-Built with Java, microservice architecture, and Docker.
+**Project Overview:**
+
+An online grocery shopping platform that provides product browsing, user authentication, inventory management, and shopping services.
+
+**Responsibilities:**
+- Led the technical development and backend architecture.
+- Designed and implemented authentication and API Gateway components.
+- Worked with Nginx for request routing and gateway infrastructure.
+- Developed backend services for:
+  - User Management
+  - Product Management
+  - Product Catalog
+  - Stock Management
+  - Voucher Management
+- Implemented a Chatbox feature.
+
+**Technologies & Tools:**
+- Java
+- Spring
+- Microservice Architecture
+
+---
+
+## Contact
+
+- **Email:** nguyenducluongwe@gmail.com
+- **Phone:** 0946186245
+- **GitHub:** [NguyenDucLuongWork](https://github.com/NguyenDucLuongWork)

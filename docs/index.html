@@ -174,6 +174,23 @@
       color: #435366;
     }
 
+    .project-meta {
+      margin: 4px 0 0;
+      color: #5b6d7f;
+      font-size: 13px;
+    }
+
+    .project-bullets {
+      margin: 6px 0 0;
+      padding-left: 19px;
+      color: #435366;
+      font-size: 13px;
+    }
+
+    .project-bullets li + li {
+      margin-top: 3px;
+    }
+
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -232,6 +249,10 @@
         grid-template-columns: 1fr;
         gap: 18px;
       }
+
+      .project-bullets {
+        font-size: 13px;
+      }
     }
 
     @media print {
@@ -266,7 +287,7 @@
     <header class="cv-header">
       <div>
         <h1 class="cv-name">Nguyễn Đức Lương</h1>
-        <p class="cv-headline">Software Engineering Student | Unity Developer</p>
+        <p class="cv-headline">Unity Developer | Software Engineering Student</p>
         <div class="cv-contact">
           <span class="cv-contact-item">
             <svg class="cv-contact-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -301,10 +322,12 @@
     </header>
 
     <section class="cv-section">
-      <h2 class="section-title">Profile</h2>
+      <h2 class="section-title">About Me</h2>
       <p>
-        Software Engineering student who enjoys exploring new technologies and building software projects.
-        Eager to strengthen technical skills, gain practical experience, and keep learning through challenging projects.
+        I am an aspiring Unity Developer with a strong interest in game development, software architecture,
+        and emerging technologies. I enjoy building game systems, exploring technical solutions, and using
+        AI-assisted workflows to improve development efficiency. I am eager to gain practical experience
+        and continuously develop my engineering skills.
       </p>
     </section>
 
@@ -312,7 +335,7 @@
       <h2 class="section-title">Education</h2>
       <div class="education-row">
         <h3 class="education-name">Industrial University of Ho Chi Minh City</h3>
-        <span class="education-date">2021–2026</span>
+        <span class="education-date">2021 – Expected 2026/2027</span>
       </div>
       <p>Software Engineering</p>
     </section>
@@ -323,7 +346,7 @@
         <div class="project-heading">
           <h3 class="project-title">
             <a href="https://github.com/NguyenDucLuongWork/HarvestGrid">
-              HarvestGrid
+              HarvestGrid – Mobile Casual Farming Game
               <svg class="project-link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path d="M14 3h7v7"></path>
                 <path d="M10 14 21 3"></path>
@@ -331,18 +354,25 @@
               </svg>
             </a>
           </h3>
-          <span class="project-role">Team Leader · Developer · Artist</span>
+          <span class="project-role">Technical Lead · Gameplay Developer · Tester · Artist</span>
         </div>
+        <p class="project-meta">Team size: 2 members</p>
         <p class="project-detail">
-          Unity and C# project involving uGUI, UI Toolkit (UXML), in-game MCP and CLI tools,
-          built-in LLM integration, and an agentic AI development workflow.
+          A mobile casual game combining inventory management and automated farming mechanics,
+          where players manage their inventory and develop their farms.
         </p>
+        <ul class="project-bullets">
+          <li>Led technical development and independently handled most gameplay systems, mechanics, UI, and integration.</li>
+          <li>Worked on testing, debugging, and improving the overall gameplay experience.</li>
+          <li>Collaborated on development while handling most technical and visual implementation tasks.</li>
+          <li>Unity &amp; C#, uGUI and UI Toolkit (UXML), in-game MCP and CLI tools, built-in LLM integration, and AI-assisted development workflow.</li>
+        </ul>
       </article>
       <article class="project">
         <div class="project-heading">
           <h3 class="project-title">
             <a href="https://github.com/NguyenDucLuongWork/bachhoanhanh">
-              Bach Hoa Nhanh — Grocery E-commerce Website
+              Bach Hoa Nhanh – Grocery E-commerce Website
               <svg class="project-link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path d="M14 3h7v7"></path>
                 <path d="M10 14 21 3"></path>
@@ -350,9 +380,20 @@
               </svg>
             </a>
           </h3>
-          <span class="project-role">Team Leader · Backend Developer</span>
+          <span class="project-role">Technical Lead · Backend Developer</span>
         </div>
-        <p class="project-detail">Built with Java, microservice architecture, and Docker.</p>
+        <p class="project-meta">Team size: 4 members</p>
+        <p class="project-detail">
+          An online grocery shopping platform providing product browsing, user authentication,
+          inventory management, and shopping services.
+        </p>
+        <ul class="project-bullets">
+          <li>Led technical development and backend architecture.</li>
+          <li>Designed and implemented authentication and API Gateway components.</li>
+          <li>Used Nginx for request routing and gateway infrastructure.</li>
+          <li>Developed user, product, catalog, stock, and voucher management services, plus a chatbox feature.</li>
+          <li>Java, Spring, and microservice architecture.</li>
+        </ul>
       </article>
     </section>
 
@@ -368,7 +409,7 @@
             <li>Game Optimization</li>
             <li>HLSL, ShaderLab &amp; Shader Graph</li>
             <li>Unity UI: uGUI &amp; UI Toolkit (UXML)</li>
-            <li>Agentic AI Development Workflow</li>
+            <li>AI-Assisted Development Workflow</li>
           </ul>
         </div>
         <div>
@@ -376,6 +417,7 @@
           <ul class="skill-list">
             <li>Git &amp; GitHub</li>
             <li>Java</li>
+            <li>Spring</li>
             <li>Basic Microservice Architecture</li>
           </ul>
         </div>
