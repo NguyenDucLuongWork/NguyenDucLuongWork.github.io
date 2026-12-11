@@ -11,13 +11,13 @@ GitHub: [github.com/NguyenDucLuongWork](https://github.com/NguyenDucLuongWork)
 
 ## About Me
 
-I am an aspiring Unity Developer with a strong interest in game development, software architecture, and emerging technologies. I enjoy building game systems, exploring technical solutions, and using AI-assisted workflows to improve development efficiency. I am eager to gain practical experience and continuously develop my engineering skills.
+Unity Developer with a focus on gameplay systems, UI, and development tools. Seeking an internship or junior position to apply my skills and contribute to building production-quality mobile games.
 
 ## Education
 
 **Industrial University of Ho Chi Minh City**  
 Software Engineering  
-2021 – Expected 2026/2027
+2022 – Expected 2027
 
 ## Technical Skills
 
@@ -45,17 +45,11 @@ Software Engineering
 A mobile casual game combining inventory management and automated farming mechanics, where players manage their inventory and develop their farms.
 
 **Responsibilities:**
-- Led the technical development and implementation of the game.
-- Independently handled most gameplay development, including game systems, mechanics, UI, and gameplay integration.
-- Worked on testing, debugging, and improving the overall gameplay experience.
-- Collaborated on development while handling most technical and visual implementation tasks.
+- Built core gameplay systems for inventory management, automated farming, and UI using uGUI and UI Toolkit.
+- Developed in-game MCP and CLI tools and integrated an LLM to support development and gameplay.
+- Created art assets, tested the game, and balanced gameplay.
 
-**Technologies & Tools:**
-- Unity & C#
-- uGUI and UI Toolkit (UXML)
-- In-game MCP and CLI tools
-- Built-in LLM integration
-- AI-Assisted Development Workflow
+**Tech:** Unity, C#, uGUI, UI Toolkit (UXML), MCP/CLI tools, built-in LLM integration, AI-assisted development workflow.
 
 ### 2. Bach Hoa Nhanh – Grocery E-commerce Website
 
@@ -80,10 +74,7 @@ An online grocery shopping platform that provides product browsing, user authent
   - Voucher Management
 - Implemented a Chatbox feature.
 
-**Technologies & Tools:**
-- Java
-- Spring
-- Microservice Architecture
+**Tech:** Java, Spring, microservice architecture.
 
 ---
 
