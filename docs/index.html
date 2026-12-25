@@ -21,10 +21,50 @@
     .cv-page {
       box-sizing: border-box;
       max-width: 880px;
-      margin: 40px auto;
+      margin: 16px auto 40px;
       padding: 54px 64px;
       background: #fff;
       box-shadow: 0 8px 32px rgba(29, 48, 69, 0.1);
+    }
+
+    .cv-toolbar {
+      box-sizing: border-box;
+      display: flex;
+      justify-content: flex-end;
+      max-width: 880px;
+      margin: 24px auto 0;
+    }
+
+    .cv-download {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 4px;
+      background: #244c70;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .cv-download:hover {
+      background: #193b59;
+    }
+
+    .cv-download:focus-visible {
+      outline: 2px solid #24618f;
+      outline-offset: 2px;
+    }
+
+    .cv-download svg {
+      width: 15px;
+      height: 15px;
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-width: 2;
     }
 
     .cv-header {
@@ -240,6 +280,11 @@
     }
 
     @media (max-width: 640px) {
+      .cv-toolbar {
+        margin: 0;
+        padding: 12px 22px;
+      }
+
       .cv-page {
         margin: 0;
         padding: 30px 22px;
@@ -292,6 +337,10 @@
         print-color-adjust: exact;
       }
 
+      .cv-toolbar {
+        display: none;
+      }
+
       .cv-page {
         max-width: none;
         margin: 0;
@@ -316,6 +365,16 @@
 </head>
 
 <body>
+  <div class="cv-toolbar">
+    <a class="cv-download" href="./Nguyen-Duc-Luong-CV.pdf" download>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 3v12"></path>
+        <path d="m7 10 5 5 5-5"></path>
+        <path d="M4 21h16"></path>
+      </svg>
+      Download PDF
+    </a>
+  </div>
   <main class="cv-page">
     <header class="cv-header">
       <div>
