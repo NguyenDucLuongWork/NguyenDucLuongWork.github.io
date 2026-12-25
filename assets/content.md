@@ -11,7 +11,7 @@ GitHub: [github.com/NguyenDucLuongWork](https://github.com/NguyenDucLuongWork)
 
 ## About Me
 
-Unity Developer with a focus on gameplay systems, UI, and development tools. Seeking an intern or fresher position to apply my skills and contribute to building production-quality mobile games.
+Unity Developer with a focus on gameplay systems, UI, and development tools. Seeking an intern or fresher position to apply my skills and contribute to building production-quality mobile games. Ready to work full-time and available to start immediately.
 
 ## Education
 
