@@ -19,6 +19,10 @@ Unity Developer with a focus on gameplay systems, UI, and development tools. See
 Software Engineering  
 2022 – Expected 2027
 
+## Certificates
+
+- TOEIC 765
+
 ## Technical Skills
 
 | Game Development | Software Development |
@@ -38,7 +42,10 @@ Software Engineering
 **Role:** Technical Lead, Gameplay Developer, Tester, and Artist  
 **Team Size:** 2 members
 
-**Repository:** [github.com/NguyenDucLuongWork/HarvestGrid](https://github.com/NguyenDucLuongWork/HarvestGrid)
+**Repository:** [github.com/NguyenDucLuongWork/HarvestGrid](https://github.com/NguyenDucLuongWork/HarvestGrid)  
+**Video:** [youtube.com/watch?v=ClvcBtUUsis](https://www.youtube.com/watch?v=ClvcBtUUsis)  
+**itch.io:** [nguyen-duc-luong.itch.io/harvestgrid](https://nguyen-duc-luong.itch.io/harvestgrid)  
+**Status:** Published on Google Play (Closed testing)
 
 **Project Overview:**
 
@@ -51,7 +58,28 @@ A mobile casual game combining inventory management and automated farming mechan
 
 **Tech:** Unity, C#, uGUI, UI Toolkit (UXML), MCP/CLI tools, built-in LLM integration, AI-assisted development workflow.
 
-### 2. Bach Hoa Nhanh – Grocery E-commerce Website
+### 2. SimplyStrategy – 3D Grand Strategy Game (Mobile & PC)
+
+**Role:** Solo Developer  
+**Team Size:** 1 member
+
+**Repository:** [github.com/NguyenDucLuongWork/SimplyStrategy](https://github.com/NguyenDucLuongWork/SimplyStrategy)  
+**Video:** [youtube.com/watch?v=88uSJ18QY1k](https://www.youtube.com/watch?v=88uSJ18QY1k)  
+**itch.io:** [nguyen-duc-luong.itch.io/simplystrategy](https://nguyen-duc-luong.itch.io/simplystrategy)
+
+**Project Overview:**
+
+A real-time grand strategy game inspired by Europa Universalis IV, where players lead any country on a 3D world map through economy, war, and peace.
+
+**Responsibilities:**
+- Built economy, army, combat, war/peace, AI country, and save/load systems.
+- Designed a minimalist UI and controls for touch, mouse, and keyboard.
+- Optimized soldier and city rendering with GPU instancing, vertex animation, and a shared color atlas.
+- Used an AI-assisted workflow for implementation and testing.
+
+**Tech:** Unity 6, C#, URP, UI Toolkit, Input System, HLSL.
+
+### 3. Bach Hoa Nhanh – Grocery E-commerce Website
 
 **Role:** Technical Lead and Backend Developer  
 **Team Size:** 4 members

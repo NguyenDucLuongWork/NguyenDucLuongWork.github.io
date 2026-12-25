@@ -186,6 +186,25 @@
       font-size: 13px;
     }
 
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3px 16px;
+      margin-top: 4px;
+      font-size: 13px;
+    }
+
+    .project-links a {
+      color: #245d83;
+      text-decoration: underline;
+      text-decoration-color: #adc2d2;
+      text-underline-offset: 3px;
+    }
+
+    .project-links a:hover {
+      color: #24618f;
+    }
+
     .project-bullets {
       margin: 6px 0 0;
       padding-left: 19px;
@@ -284,6 +303,14 @@
       .project {
         break-inside: avoid;
       }
+
+      .cv-section-projects {
+        break-inside: auto;
+      }
+
+      .section-title {
+        break-after: avoid;
+      }
     }
   </style>
 </head>
@@ -345,6 +372,11 @@
     </section>
 
     <section class="cv-section">
+      <h2 class="section-title">Certificates</h2>
+      <p>TOEIC 765</p>
+    </section>
+
+    <section class="cv-section cv-section-projects">
       <h2 class="section-title">Project Experience</h2>
       <article class="project">
         <div class="project-heading">
@@ -361,6 +393,12 @@
           <span class="project-role">Technical Lead · Gameplay Developer · Tester · Artist</span>
         </div>
         <p class="project-meta">Team size: 2 members</p>
+        <p class="project-meta">Published on Google Play (Closed testing)</p>
+        <div class="project-links">
+          <a href="https://github.com/NguyenDucLuongWork/HarvestGrid">GitHub</a>
+          <a href="https://www.youtube.com/watch?v=ClvcBtUUsis">Video</a>
+          <a href="https://nguyen-duc-luong.itch.io/harvestgrid">itch.io</a>
+        </div>
         <p class="project-detail">
           A mobile casual game combining inventory management and automated farming mechanics,
           where players manage their inventory and develop their farms.
@@ -371,6 +409,38 @@
           <li>Created art assets, tested the game, and balanced gameplay.</li>
         </ul>
         <p class="project-tech"><strong>Tech:</strong> Unity, C#, uGUI, UI Toolkit (UXML), MCP/CLI tools, built-in LLM integration, AI-assisted development workflow.</p>
+      </article>
+      <article class="project">
+        <div class="project-heading">
+          <h3 class="project-title">
+            <a href="https://github.com/NguyenDucLuongWork/SimplyStrategy">
+              SimplyStrategy – 3D Grand Strategy Game (Mobile &amp; PC)
+              <svg class="project-link-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M14 3h7v7"></path>
+                <path d="M10 14 21 3"></path>
+                <path d="M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"></path>
+              </svg>
+            </a>
+          </h3>
+          <span class="project-role">Solo Developer</span>
+        </div>
+        <p class="project-meta">Team size: 1 member</p>
+        <div class="project-links">
+          <a href="https://github.com/NguyenDucLuongWork/SimplyStrategy">GitHub</a>
+          <a href="https://www.youtube.com/watch?v=88uSJ18QY1k">Video</a>
+          <a href="https://nguyen-duc-luong.itch.io/simplystrategy">itch.io</a>
+        </div>
+        <p class="project-detail">
+          A real-time grand strategy game inspired by Europa Universalis IV,
+          where players lead any country on a 3D world map through economy, war, and peace.
+        </p>
+        <ul class="project-bullets">
+          <li>Built economy, army, combat, war/peace, AI country, and save/load systems.</li>
+          <li>Designed a minimalist UI and controls for touch, mouse, and keyboard.</li>
+          <li>Optimized soldier and city rendering with GPU instancing, vertex animation, and a shared color atlas.</li>
+          <li>Used an AI-assisted workflow for implementation and testing.</li>
+        </ul>
+        <p class="project-tech"><strong>Tech:</strong> Unity 6, C#, URP, UI Toolkit, Input System, HLSL.</p>
       </article>
       <article class="project">
         <div class="project-heading">

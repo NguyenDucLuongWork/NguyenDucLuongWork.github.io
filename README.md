@@ -20,6 +20,7 @@ Software Engineering student interested in software development, game developmen
 ## Featured Projects
 
 - **HarvestGrid:** Unity-based mobile game.
+- **SimplyStrategy:** Unity-based 3D grand strategy game for mobile and PC.
 - **Bach Hoa Nhanh:** Grocery e-commerce website.
 
 ## Deployment
