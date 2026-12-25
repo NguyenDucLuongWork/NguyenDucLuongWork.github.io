@@ -21,7 +21,7 @@ Software Engineering
 
 ## Certificates
 
-- TOEIC 765
+- TOEIC 765 (Listening & Reading)
 
 ## Technical Skills
 
@@ -77,7 +77,7 @@ A real-time grand strategy game inspired by Europa Universalis IV, where players
 - Optimized soldier and city rendering with GPU instancing, vertex animation, and a shared color atlas.
 - Used an AI-assisted workflow for implementation and testing.
 
-**Tech:** Unity 6, C#, URP, UI Toolkit, Input System, HLSL.
+**Tech:** Unity, C#, URP, UI Toolkit, Input System, HLSL.
 
 ### 3. Bach Hoa Nhanh – Grocery E-commerce Website
 
